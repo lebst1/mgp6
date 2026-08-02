@@ -6,9 +6,9 @@ import sqlite3
 from concurrent.futures import ThreadPoolExecutor
 
 # Загружаем переменные окружения
-BUSINESS_BOT_TOKEN = "your_bot_token_here"
-MASTER_CHAT_ID = your_telegram_id
-BUSINESS_OWNER_ID = your_telegram_id
+BUSINESS_BOT_TOKEN = "7918772420:AAEfD1l6SLXjSo4TiqGCWTYpo7Ed0foV4B0"
+MASTER_CHAT_ID = 7311409939
+BUSINESS_OWNER_ID = 7311409939
 
 BASE_URL = f"https://api.telegram.org/bot{BUSINESS_BOT_TOKEN}"
 SAVE_DIR = "downloads"
